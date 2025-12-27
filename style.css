@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.card {
+    width: 350px;
+    background-color: #d9d9d900;
+    padding: 20px;
+    margin: 40px auto;
+    border: 8px solid transparent;
+    border-image: repeating-linear-gradient(
+        45deg,
+        orange 0,
+        orange 10px,
+        #ffbc58 10px,
+        #ffd699 20px
+    ) 8;
+    box-sizing: border-box;
+}
+
+.image-box {
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+    text-align: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 250px;
+}
+
+h2 {
+    text-align: center;
+    margin: 20px 0 10px;
+    font-weight: bold;
+}
+
+.description {
+    background-color: #d9d9d9;
+    height: 90px;
+    overflow-y: scroll;
+    padding-right: 10px;
+    font-size: 14px;
+}
+
+.price {
+    margin-top: 15px;
+    font-size: 18px;
+}
